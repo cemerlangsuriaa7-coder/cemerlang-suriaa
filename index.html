@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cemerlang Suriaa — Menerangi Masa Depan Dengan Ilmu &amp; Inovasi</title>
+  <meta name="description" content="Platform pembelajaran moden yang menggabungkan teknik akademik terbukti dan pendekatan teknologi terkini untuk melahirkan pelajar cemerlang." />
+  <link rel="icon" type="image/png" href="keje.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1. Navigasi Atas (Sticky Navbar) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#utama" class="brand-link">
+        <span class="brand-icon-box" style="background: #FFFFFF; border-radius: 50%; overflow: hidden; border: 1.5px solid #CBD5E1; padding: 0;">
+          <img src="keje.png" alt="Logo Cemerlang Suriaa" class="brand-icon" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.12);" />
+        </span>
+        <span class="brand-name">CEMERLANG SURIAA</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <a href="#utama" class="nav-link">Utama</a>
+        <a href="#kelebihan" class="nav-link">Kelebihan</a>
+        <a href="#program" class="nav-link">Program</a>
+        <a href="#hubungi" class="nav-link">Hubungi Kami</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#hubungi" class="btn btn-primary btn-sm nav-cta">Hubungi Kami</a>
+        <button
+          type="button"
+          id="butangMenu"
+          aria-expanded="false"
+          aria-controls="menuTelefon"
+          aria-label="Buka menu navigasi"
+          class="mobile-menu-btn"
+        >
+          <svg id="ikonBuka" class="menu-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg id="ikonTutup" class="menu-svg is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Responsif Telefon -->
+    <div id="menuTelefon" class="mobile-menu is-hidden">
+      <nav class="mobile-nav" aria-label="Navigasi Telefon">
+        <a href="#utama" class="mobile-nav-link">Utama</a>
+        <a href="#kelebihan" class="mobile-nav-link">Kelebihan</a>
+        <a href="#program" class="mobile-nav-link">Program</a>
+        <a href="#hubungi" class="btn btn-primary btn-full mobile-cta">Hubungi Kami</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Bahagian Utama (Hero Section Berpusat) -->
+    <section id="utama" class="hero-section">
+      <svg class="hero-circuit-bg" viewBox="0 0 1440 640" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M-40 120H240L300 180H490" stroke="currentColor" stroke-width="1.2" />
+        <circle cx="490" cy="180" r="4" fill="#0D9488" fill-opacity="0.35" />
+        <path d="M1480 120H1190L1130 180H950" stroke="currentColor" stroke-width="1.2" />
+        <circle cx="950" cy="180" r="4" fill="#0D9488" fill-opacity="0.35" />
+        <path d="M1480 480H1210L1150 420H980" stroke="currentColor" stroke-width="1.2" />
+        <circle cx="980" cy="420" r="4" fill="currentColor" />
+        <path d="M-20 480H250L310 420H470" stroke="currentColor" stroke-width="1.2" />
+        <circle cx="470" cy="420" r="4" fill="currentColor" />
+        <circle cx="720" cy="320" r="240" stroke="currentColor" stroke-width="0.9" stroke-dasharray="6 6" />
+      </svg>
+
+      <div class="hero-container">
+        <div class="hero-emblem" style="width: 124px; height: 124px; border-radius: 50%; background: #FFFFFF; overflow: hidden; padding: 0; border: 3px solid #FFFFFF; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1), 0 0 0 1px #E2E8F0; margin: 0 auto 28px;">
+          <img src="keje.png" alt="Logo Rasmi Cemerlang Suriaa" class="hero-emblem-svg" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.12);" />
+        </div>
+
+        <p class="hero-kicker">Akademi Pendidikan &amp; Inovasi Pembelajaran Malaysia</p>
+
+        <h1 class="hero-title">Menerangi Masa Depan Dengan Ilmu &amp; Inovasi</h1>
+
+        <p class="hero-subtitle">
+          Platform pembelajaran moden yang menggabungkan teknik akademik terbukti dan pendekatan teknologi terkini untuk melahirkan pelajar cemerlang.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#program" class="btn btn-primary btn-lg">Lihat Program Kami</a>
+          <a href="#hubungi" class="btn btn-outline btn-lg">Hubungi Kami</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Kelebihan Kami (Grid 3 Kolum) -->
+    <section id="kelebihan" class="section-band section-slate">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Kelebihan Kami</p>
+          <h2 class="section-title">Pendekatan pembelajaran moden yang terarah dan menyeluruh</h2>
+          <p class="section-desc">
+            Setiap pelajar dibimbing dengan gabungan strategi akademik yang terbukti berkesan serta sokongan bahan digital interaktif.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-white">
+            <div class="card-icon-badge">
+              <svg class="card-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <h3 class="card-title">Tenaga Pengajar Berpengalaman</h3>
+            <p class="card-text">
+              Dibimbing oleh barisan guru dan fasilitator berpengalaman yang mahir menyampaikan konsep sukar secara mudah, sabar, dan berkesan.
+            </p>
+          </article>
+
+          <article class="card card-white">
+            <div class="card-icon-badge">
+              <svg class="card-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+                <path d="M9 9l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="card-title">Modul Pembelajaran Interaktif &amp; Digital</h3>
+            <p class="card-text">
+              Dilengkapi nota visual digital, latihan berpandu teknologi, dan paparan interaktif yang merangsang kefahaman serta minat belajar.
+            </p>
+          </article>
+
+          <article class="card card-white">
+            <div class="card-icon-badge">
+              <svg class="card-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="5" />
+                <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+              </svg>
+            </div>
+            <h3 class="card-title">Bimbingan Berfokus &amp; Sistematik</h3>
+            <p class="card-text">
+              Susunan pembelajaran yang teratur membolehkan pemantauan kefahaman setiap pelajar secara teliti serta pengukuhan pada topik penting.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Senarai Program & Kursus (Grid 3 Kad) -->
+    <section id="program" class="section-band section-white">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Program &amp; Kursus</p>
+          <h2 class="section-title">Senarai Program &amp; Kursus</h2>
+          <p class="section-desc">
+            Rangkaian program akademik dan bengkel kemahiran teknologi yang disusun mengikut keperluan peringkat sekolah rendah hingga menengah.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-slate card-flex">
+            <p class="program-tag">Inovasi &amp; Teknologi Masa Hadapan</p>
+            <h3 class="program-title">Bengkel Kemahiran Digital &amp; STEM</h3>
+            <p class="program-desc">
+              Pendedahan amali kepada bidang sains, teknologi, kejuruteraan, dan matematik bagi mengasah kreativiti digital pelajar.
+            </p>
+            <div class="program-list-wrap">
+              <p class="program-list-heading">Modul Pembelajaran:</p>
+              <ul class="program-list">
+                <li><span class="check-mark" aria-hidden="true">&#10003;</span><span>Asas Pengaturcaraan &amp; Logik Komputer</span></li>
+                <li><span class="check-mark" aria-hidden="true">&#10003;</span><span>Reka Bentuk Laman Web &amp; Kreativiti Digital</span></li>
+                <li><span class="check-mark" aria-hidden="true">&#10003;</span><span>Projek Eksperimen Sains &amp; Kejuruteraan</span></li>
+                <li><span class="check-mark" aria-hidden="true">&#10003;</span><span>Penyelesaian Masalah &amp; Pemikiran Inovatif</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card card-slate card-flex">
+            <p class="program-tag">Ulang Kaji Strategik</p>
+            <h3 class="program-title">Seminar Intensif &amp; Persediaan Peperiksaan</h3>
+            <p class="program-desc">
+              Sesi pecutan akhir dan pemantapan teknik menjawab soalan peperiksaan dengan keyakinan serta ketepatan masa.
+            </p>
+            <div class="program-list-wrap">
+              <p class="program-list-heading">Fokus Persediaan:</p>
+              <ul class="program-list">
+                <li><span class="check-mark" aria-hidden="true">&#10003;</span><span>Teknik Menjawab Soalan Berstruktur &amp; Esei</span></li>
+                <li><span class="check-mark" aria-hidden="true">&#10003;</span><span>Penguasaan Topik Kritikal &amp; Latih Tubi</span></li>
+                <li><span class="check-mark" aria-hidden="true">&#10003;</span><span>Pengurusan Masa Ketika Peperiksaan</span></li>
+                <li><span class="check-mark" aria-hidden="true">&#10003;</span><span>Nota Padat &amp; Peta Minda Digital</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Bahagian Hubungi Kami (Paparan Maklumat Sahaja - Tanpa Borang) -->
+    <section id="hubungi" class="section-band section-slate section-last">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Maklumat Perhubungan</p>
+          <h2 class="section-title">Hubungi Kami</h2>
+          <p class="section-desc">
+            Hubungi pasukan Cemerlang Suriaa secara terus melalui saluran rasmi di bawah untuk sebarang pertanyaan mengenai jadual kelas dan bengkel.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card card-white card-between">
+            <div>
+              <div class="contact-icon-badge">
+                <svg class="contact-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <h3 class="contact-title">No. Telefon &amp; WhatsApp</h3>
+              <p class="contact-phone">+6010-943 4032</p>
+              <p class="contact-note">Pertanyaan pantas bersama penyelaras program kami.</p>
+            </div>
+            <div class="contact-action">
+              <a
+                href="https://wa.me/60109434032"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full btn-sm"
+              >
+                WhatsApp Kami
+              </a>
+            </div>
+          </div>
+
+          <div class="card card-white card-between">
+            <div>
+              <div class="contact-icon-badge">
+                <svg class="contact-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="M22 7l-10 6L2 7" />
+                </svg>
+              </div>
+              <h3 class="contact-title">Alamat E-mel Rasmi</h3>
+              <p class="contact-email">cemerlangsuriaa7@gmail.com</p>
+              <p class="contact-note">Saluran rasmi untuk pertanyaan kursus dan kerjasama institusi.</p>
+            </div>
+          </div>
+
+          <div class="card card-white card-between">
+            <div>
+              <div class="contact-icon-badge">
+                <svg class="contact-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <h3 class="contact-title">Lokasi Akademi &amp; Waktu Operasi</h3>
+              <p class="contact-address">
+                57-3, Jalan Puteri 2/3, Bandar Puteri, 47100 Puchong, Selangor
+              </p>
+            </div>
+            <div class="contact-hours-box">
+              <p class="hours-label">Waktu Operasi</p>
+              <p class="hours-value">Isnin–Jumaat, 9:00 AM – 6:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#utama" class="footer-brand-link">
+            <span class="footer-icon-box" style="background: #FFFFFF; border-radius: 50%; overflow: hidden; padding: 0;">
+              <img src="keje.png" alt="Logo Cemerlang Suriaa" class="footer-icon" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.12);" />
+            </span>
+            <span class="footer-brand-name">CEMERLANG SURIAA</span>
+          </a>
+          <p class="footer-summary">
+            Akademi pendidikan dan platform teknologi pembelajaran di Malaysia yang berdedikasi membimbing pelajar mencapai potensi terbaik melalui ilmu dan inovasi.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Pautan Pantas</h3>
+          <ul class="footer-links">
+            <li><a href="#utama">Utama</a></li>
+            <li><a href="#kelebihan">Kelebihan</a></li>
+            <li><a href="#program">Program</a></li>
+            <li><a href="#hubungi">Hubungi Kami</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social-col">
+          <h3 class="footer-heading">Ikuti Kami</h3>
+          <div class="social-row">
+            <a href="https://www.facebook.com/people/Cemerlang-Suriaa/61586806590412/" target="_blank" rel="noopener noreferrer" aria-label="Laman Facebook Cemerlang Suriaa" class="social-btn">
+              <svg class="social-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.6v3h2.7v8h3.2z" />
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/cemerlangsuriaa/" target="_blank" rel="noopener noreferrer" aria-label="Laman Instagram Cemerlang Suriaa" class="social-btn">
+              <svg class="social-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Cemerlang Suriaa. Hak Cipta Terpelihara.</p>
+        <p>Menerangi Masa Depan Dengan Ilmu &amp; Inovasi</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
